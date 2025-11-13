@@ -1,0 +1,15 @@
+{
+	"id": "playlist-tags",
+	"title": "Playlist Tags",
+	"version": "1.0.0",
+	"compatibility": {
+		"minimum": "13",
+		"verified": "13"
+	},
+	"esmodules": [
+		"scripts/main.js"
+	],
+	"url": "https://github.com/JulenBordonaba/playlist-tags",
+	"manifest": "https://github.com/JulenBordonaba/playlist-tags/releases/latest/download/module.json",
+	"download": "https://github.com/JulenBordonaba/playlist-tags/releases/latest/download/module.zip"
+}
